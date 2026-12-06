@@ -13,3 +13,19 @@ Reglas:
 - Personajes ficticios, de Latinoamérica, que no se parecen a nadie real.
 - Nunca se presentan como clientes ni dan testimonios.
 - Para generar una escena, usa el prompt base **y** las imágenes de referencia. No inventes caras nuevas: si hace falta alguien, primero se agrega aquí.
+
+## Elenco actual
+
+Sacado de los reels por industria (versiones subtituladas, noviembre de 2026).
+
+| Carpeta | Rol | Reel de origen |
+|---|---|---|
+| `encargado-gasolinera/` | Encargado de turno nocturno en estación de servicio | Estaciones de servicio |
+| `cocinera/` | Responsable de apertura de cocina | Restaurantes |
+| `cocinero/` | Cocinero de línea | Home |
+| `operaria-planta/` | Operaria de línea en planta de alimentos | Plantas |
+| `inspectora-calidad/` | Inspectora de calidad en planta | Calidad |
+| `jefa-calidad/` | Responsable de calidad con auditoría en papel (gancho de dolor) | Calidad |
+| `tecnico-mantenimiento/` | Técnico de mantenimiento en sitio | Mantenimiento |
+| `gerente-oficina/` | Cliente de la empresa de mantenimiento que pide pruebas (gancho de dolor) | Mantenimiento |
+| `operadora-logistica/` | Operadora de patio en centro de distribución | Logística |
