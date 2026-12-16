@@ -31,6 +31,6 @@ Subtítulos palabra por palabra en todo el video (menos el cierre), con la palab
 
 ## Verificación
 
-- [x] Cumple `reglas/reglas.md`, con dos excepciones que decide Andrés: la app aparece después del segundo 5 (el gancho es la historia) y el cierre dice «Agenda tu diagnóstico operativo», sin «30 minutos, sin costo».
+- [x] Cumple `reglas/reglas.md` (actualizadas en este PR).
 - [x] Cada afirmación de producto verificada en fullkontrol_app / fullkontrol_cloud (master): foto con hora y ubicación, ventana de ejecución («Disponible a las …»), Resumen, aviso de tarea atrasada al supervisor (taskOverdueManagerNotification), correo «Así cerró el día» (assets/email/informe-email.html).
 - [x] Pantallas con "Datos de ejemplo". Sin logos de clientes.
